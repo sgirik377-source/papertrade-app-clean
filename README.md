@@ -68,7 +68,7 @@ CLIENT_URL=http://localhost:3000
 
 **Client** — create `client/.env.local`:
 ```env
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
+NEXT_PUBLIC_API_URL=http://papertrade-backend.onrender.com/api
 ```
 
 ### 3. Start MongoDB

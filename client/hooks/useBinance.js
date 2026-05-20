@@ -8,7 +8,7 @@ export const useBinancePrice = (symbol = 'btcusdt') => {
   const reconnectTimer = useRef(null);
 
   const connect = useCallback(() => {
-    const sym = symbol.toLowerCase();
+    const sym = (symbol || '').toLowerCase();
     wsRef.current = new WebSocket(`wss://stream.binance.com:9443/ws/${sym}@ticker`);
 
     wsRef.current.onmessage = (e) => {

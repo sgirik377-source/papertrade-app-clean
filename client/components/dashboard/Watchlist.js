@@ -28,7 +28,10 @@ export default function Watchlist({ onSelectSymbol, selectedSymbol }) {
   }, []);
 
   const filtered = prices.filter(p =>
-    p.symbol.toLowerCase().includes(search.toLowerCase())
+    (p && p.symbol
+  ? p.symbol.toLowerCase().includes((search || '').toLowerCase())
+  : false
+)
   );
 
   return (
